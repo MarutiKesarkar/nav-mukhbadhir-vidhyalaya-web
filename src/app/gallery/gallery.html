@@ -1,0 +1,16 @@
+<div class="container py-5">
+ <div class="row g-4">
+  @for(img of images; track img){
+    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+      <div class="gallery-card ratio-4x5 ratio-sm-4x3">
+        <div class="gallery-bg"
+           [style.background-image]="'url(' + img + ')'">
+        </div>
+        <p>img</p>
+        <div class="gallery-overlay"></div>
+      </div>
+    </div>
+    }
+
+  </div>
+</div>
